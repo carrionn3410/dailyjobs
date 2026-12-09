@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T10:37:34.585+01:00",
+ "maj": "2026-12-09T22:22:54.116+01:00",
  "offres": [
   {
    "titre": "Chef",
@@ -50,6 +50,16 @@
    "drapeau": "🇦🇺",
    "salaire": "AUD 79.500 / tahun",
    "salaire_idr": "Rp 80 jt"
+  },
+  {
+   "titre": "[123][Yeongdeungpo, Seoul] Jokbal Restaurant Kitchen Part-time Job\nOpening｜Hourly Wage 13,000 Won｜4 PM–9 PM",
+   "entreprise": "Agen Perekrutan Korea / Korean Recruitment Agency",
+   "lieu": "Korea Selatan / South Korea",
+   "lien": "https://www.jobploy.kr/en/recruit/food-and-beverage-seoul-kitchen-assistant-178381",
+   "pays": "Corée du Sud",
+   "drapeau": "🇰🇷",
+   "salaire": "KRW 13.000 / jam",
+   "salaire_idr": "Rp 31 jt"
   }
  ]
 }
